@@ -1,0 +1,165 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=1.15cm]{geometry}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{microtype}
+
+\definecolor{sidebar}{HTML}{20354A}
+\definecolor{accent}{HTML}{287C8E}
+\definecolor{muted}{HTML}{65717C}
+\graphicspath{{ressources/photo/}{../ressources/photo/}{../../ressources/photo/}}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.15em,itemsep=1pt,topsep=2pt,parsep=0pt}
+\hypersetup{hidelinks}
+
+\newcommand{\sidetitle}[1]{%
+  \vspace{0.52cm}\textcolor{white}{\large\bfseries #1}\par
+  \vspace{0.08cm}{\color{accent}\rule{\linewidth}{1.2pt}}\par
+  \vspace{0.12cm}%
+}
+\newcommand{\sectiontitle}[1]{%
+  \vspace{0.20cm}{\color{accent}\Large\bfseries #1}\par
+  \vspace{0.04cm}{\color{accent}\rule{\linewidth}{1.2pt}}\par
+  \vspace{0.08cm}%
+}
+\newcommand{\job}[3]{%
+  \textcolor{muted}{\small #1}\par
+  \textbf{#2}\par
+  {\small\itshape #3}\par
+  \vspace{0.02cm}%
+}
+\newcommand{\school}[2]{%
+  \textbf{#1}\par
+  {\small #2}\par
+  \vspace{0.07cm}%
+}
+
+\begin{document}
+\noindent
+{\setlength{\fboxsep}{0pt}%
+\colorbox{sidebar}{%
+  \begin{minipage}[t][0.96\textheight][t]{4.8cm}
+    \vspace{0.38cm}
+    \hspace{0.4cm}%
+    \begin{minipage}{4.0cm}
+      \centering
+      \includegraphics[width=3.1cm,trim=0 0.5167cm 0 0.5167cm,clip]{cv_photo.jpeg}
+      \par
+      \vspace{0.12cm}
+      {\color{white}\rule{3.5cm}{0.7pt}}
+      \par
+      \raggedright
+
+      \sidetitle{Contact}
+      {\color{white}\small
+        \textbf{Téléphone}\par
+        +33 786 55 02 83\par
+        \vspace{0.09cm}
+        \textbf{Adresse}\par
+        16 rue Louis Boch\par
+        74000 Annecy\par
+        \vspace{0.09cm}
+        \textbf{Email}\par
+        \href{mailto:Zgarbur.ana@gmail.com}{Zgarbur.ana@gmail.com}\par
+        \vspace{0.09cm}
+        \textbf{LinkedIn}\par
+        \href{https://www.linkedin.com/in/ana-zgarbur-44761788}{ana-zgarbur-44761788}\par
+      }
+
+      \sidetitle{Langues}
+      {\color{white}\small
+        Français — bilingue\par
+        Roumain — bilingue\par
+        Anglais — courant\par
+        Russe — courant\par
+        Espagnol — professionnel\par
+      }
+
+      \sidetitle{Compétences}
+      {\color{white}\small
+        SAP — EA ECC Production PRO\par
+        CONEX — DELTApass\par
+        Prodouane — DELTA G\par
+        Microsoft Office\par
+      }
+
+      \sidetitle{Savoir-être}
+      {\color{white}\small
+        Esprit d’équipe\par
+        Capacité d’analyse\par
+        Proactivité\par
+        Adaptabilité\par
+        Sens du contact\par
+        Aisance relationnelle\par
+      }
+    \end{minipage}
+    \vspace{0.3cm}
+  \end{minipage}%
+}}%
+\hspace{0.48cm}%
+\begin{minipage}[t]{\dimexpr\textwidth-5.28cm\relax}
+  \vspace{0pt}
+  {\fontsize{23}{26}\selectfont\bfseries Anisoara ZGARBUR}\par
+  \vspace{0.10cm}
+  {\color{accent}\large\bfseries Gestionnaire service client international}\par
+  \vspace{0.12cm}
+  {\small
+    Plus de 3 ans d’expérience dans la coordination et l’optimisation des flux à
+    l’international. Transport routier, maritime et aérien ; techniques import/export.
+    Gestion de portefeuille client : commandes, logistique et documentation.
+  }\par
+
+  \sectiontitle{Expérience professionnelle}
+
+  \job{Depuis novembre 2017}{Gestionnaire service client international}
+      {Entremont — Groupe Sodiaal, Annecy}
+  \begin{itemize}
+    \item Gérer un portefeuille clients multizones : contrats, assortiment et commandes.
+    \item Piloter l’exécution des flux logistiques : maritime (90\,\%), aérien (10\,\%).
+    \item Gérer les documents export : douane, CO, facture, BL, assurance et lettre de crédit.
+    \item Collaborer avec les interlocuteurs externes et internes : transitaires, ambassades,
+          vétérinaires, qualité, prévisions, commerciaux et usines.
+    \item Coordonner les événements exceptionnels : ruptures, dépannages et compléments.
+    \item Piloter l’implémentation des nouvelles mesures d’exportation suite au Brexit.
+    \item Analyser les ventes et les actions promotionnelles.
+  \end{itemize}
+  \vspace{0.06cm}
+
+  \job{Mars – septembre 2017}{Gestionnaire export — stage}
+      {Arval Trading — Groupe BNP Paribas, Annecy}
+  \begin{itemize}
+    \item Accompagner les clients sur les procédures export, fiscales et douanières.
+    \item Participer aux projets d’amélioration des flux export.
+    \item Préparer et contrôler les documents de douane et de transport.
+    \item Suivre les flux de marchandises sur la plateforme interne.
+  \end{itemize}
+  \vspace{0.06cm}
+
+  \job{Mars – juillet 2016}{Assistante chargée d’étude — stage}
+      {CNS Institut, Courbevoie}
+  \begin{itemize}
+    \item Former, organiser et superviser une équipe de 20 enquêteurs multilingues.
+    \item Analyser la concurrence et les prix du marché après-vente automobile.
+    \item Préparer les études et organiser la base de contacts.
+    \item Analyser et vérifier les résultats.
+    \item Rédiger et présenter les résultats aux clients.
+  \end{itemize}
+
+  \sectiontitle{Formation}
+  \school{2015 – 2017 — Master Management et Commerce International}
+         {Université d’Avignon et des Pays de Vaucluse}
+  \school{2012 – 2015 — Licence Administration Économique et Sociale}
+         {Université d’Avignon et des Pays de Vaucluse}
+  \school{2009 – 2012 — Licence Relations Économiques Internationales}
+         {Académie des Études Économiques de Moldavie}
+\end{minipage}
+\end{document}
