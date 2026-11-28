@@ -1,0 +1,169 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=1.15cm]{geometry}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{microtype}
+
+\definecolor{sidebar}{HTML}{20354A}
+\definecolor{accent}{HTML}{287C8E}
+\definecolor{muted}{HTML}{65717C}
+% Information still to be confirmed by the candidate, highlighted in red.
+\newcommand{\aconfirmer}[1]{\textcolor{red}{\textbf{[#1]}}}
+\graphicspath{{ressources/photo/}{../ressources/photo/}{../../ressources/photo/}}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=1.15em,itemsep=1pt,topsep=2pt,parsep=0pt}
+\hypersetup{hidelinks}
+
+\newcommand{\sidetitle}[1]{%
+  \vspace{0.52cm}\textcolor{white}{\large\bfseries #1}\par
+  \vspace{0.08cm}{\color{accent}\rule{\linewidth}{1.2pt}}\par
+  \vspace{0.12cm}%
+}
+\newcommand{\sectiontitle}[1]{%
+  \vspace{0.20cm}{\color{accent}\Large\bfseries #1}\par
+  \vspace{0.04cm}{\color{accent}\rule{\linewidth}{1.2pt}}\par
+  \vspace{0.08cm}%
+}
+\newcommand{\job}[3]{%
+  \textcolor{muted}{\small #1}\par
+  \textbf{#2}\par
+  {\small\itshape #3}\par
+  \vspace{0.02cm}%
+}
+\newcommand{\school}[2]{%
+  \textbf{#1}\par
+  {\small #2}\par
+  \vspace{0.07cm}%
+}
+
+\begin{document}
+\noindent
+{\setlength{\fboxsep}{0pt}%
+\colorbox{sidebar}{%
+  \begin{minipage}[t][0.96\textheight][t]{4.8cm}
+    \vspace{0.38cm}
+    \hspace{0.4cm}%
+    \begin{minipage}{4.0cm}
+      \centering
+      \includegraphics[width=3.1cm,trim=0 0.5167cm 0 0.5167cm,clip]{cv_photo.jpeg}
+      \par
+      \vspace{0.12cm}
+      {\color{white}\rule{3.5cm}{0.7pt}}
+      \par
+      \raggedright
+
+      \sidetitle{Contact}
+      {\color{white}\small
+        \textbf{Phone}\par
+        +33 786 55 02 83\par
+        \vspace{0.09cm}
+        \textbf{Address}\par
+        16 rue Louis Boch\par
+        74000 Annecy\par
+        \vspace{0.09cm}
+        \textbf{Email}\par
+        \href{mailto:Zgarbur.ana@gmail.com}{Zgarbur.ana@gmail.com}\par
+        \vspace{0.09cm}
+        \textbf{LinkedIn}\par
+        \href{https://www.linkedin.com/in/ana-zgarbur-44761788}{ana-zgarbur-44761788}\par
+      }
+
+      \sidetitle{Languages}
+      {\color{white}\small
+        French — bilingual\par
+        English — fluent\par
+        Romanian — bilingual\par
+        Russian — fluent\par
+        Spanish — professional proficiency\par
+      }
+
+      \sidetitle{ERP \& tools}
+      {\color{white}\small
+        ERP SAP — EA ECC Production PRO\par
+        Microsoft Office\par
+        Customs: CONEX — DELTApass\par
+        Customs: Prodouane — DELTA G\par
+      }
+
+      \sidetitle{Personal strengths}
+      {\color{white}\small
+        Interpersonal skills\par
+        Teamwork\par
+        Analytical skills\par
+        Proactivity\par
+        Adaptability\par
+        Ease in connecting with others\par
+      }
+    \end{minipage}
+    \vspace{0.3cm}
+  \end{minipage}%
+}}%
+\hspace{0.48cm}%
+\begin{minipage}[t]{\dimexpr\textwidth-5.28cm\relax}
+  \vspace{0pt}
+  {\fontsize{23}{26}\selectfont\bfseries Anisoara ZGARBUR}\par
+  \vspace{0.10cm}
+  {\color{accent}\large\bfseries Supply Chain \& Order Management Professional}\par
+  \vspace{0.12cm}
+  {\small
+    \aconfirmer{3+} years of experience in supply chain and logistics within an international
+    manufacturing group: order management, delivery follow-up and supply continuity.
+    SAP ERP user, used to cross-functional work with quality, forecasting and factories
+    in a multicultural environment. Fluent in French and English.
+  }\par
+
+  \sectiontitle{Professional experience}
+
+  \job{Since November 2017}{International Customer Service Coordinator}
+      {Entremont — Groupe Sodiaal, Annecy}
+  \begin{itemize}
+    \item Manage the full order cycle for a multi-region customer portfolio: contracts,
+          product ranges, orders and delivery follow-up.
+    \item Secure supply continuity in exceptional situations: stock shortages, emergency
+          supplies and supplementary deliveries.
+    \item Collaborate cross-functionally with quality, forecasting, sales and factories,
+          and with freight forwarders, embassies and veterinarians.
+    \item Oversee logistics flows with freight forwarders: sea (90\,\%) and air (10\,\%).
+    \item Manage export documentation with attention to detail: customs, certificates of
+          origin, invoices, bills of lading, insurance and letters of credit.
+    \item Lead the implementation of new export measures following Brexit.
+    \item Analyse sales and promotional activities.
+  \end{itemize}
+  \vspace{0.06cm}
+
+  \job{March – September 2017}{Export Coordinator — internship}
+      {Arval Trading — Groupe BNP Paribas, Annecy}
+  \begin{itemize}
+    \item Participate in projects to improve export flows.
+    \item Prepare and check customs and shipping documents.
+    \item Track goods flows on the internal platform.
+    \item Support customers with export, tax and customs procedures.
+  \end{itemize}
+  \vspace{0.06cm}
+
+  \job{March – July 2016}{Research Assistant — internship}
+      {CNS Institut, Courbevoie}
+  \begin{itemize}
+    \item Train, organise and supervise a team of 20 multilingual interviewers.
+    \item Analyse competitors and market prices in the automotive aftermarket.
+    \item Analyse and verify results; write up and present them to customers.
+  \end{itemize}
+
+  \sectiontitle{Education}
+  \school{2015 – 2017 — Master’s in Management and International Business}
+         {Université d’Avignon et des Pays de Vaucluse}
+  \school{2012 – 2015 — Bachelor’s in Economic and Social Administration}
+         {Université d’Avignon et des Pays de Vaucluse}
+  \school{2009 – 2012 — Bachelor’s in International Economic Relations}
+         {Académie des Études Économiques de Moldavie}
+\end{minipage}
+\end{document}
