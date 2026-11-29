@@ -1,6 +1,6 @@
 ---
 name: candidature
-description: Générer un dossier de candidature complet (CV adapté + lettre de motivation + analyse de correspondance) à partir d'une offre déposée dans offres/*.txt. Usage : /candidature offres/<slug>.txt
+description: "Générer un dossier de candidature complet (CV adapté + lettre de motivation + analyse de correspondance) à partir d'une offre déposée dans offres/*.txt. Usage : /candidature offres/<slug>.txt"
 ---
 
 # Dossier de candidature à partir d'une offre
