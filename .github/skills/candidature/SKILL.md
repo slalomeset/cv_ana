@@ -1,13 +1,14 @@
 ---
-name: application-package
-description: Générer un dossier de candidature complet (CV adapté + lettre de motivation + analyse de correspondance) à partir d'une offre déposée dans offres/*.txt.
+name: candidature
+description: Générer un dossier de candidature complet (CV adapté + lettre de motivation + analyse de correspondance) à partir d'une offre déposée dans offres/*.txt. Usage : /candidature offres/<slug>.txt
 ---
 
 # Dossier de candidature à partir d'une offre
 
 Utilise ce skill quand l'utilisateur fournit une offre d'emploi (fichier `offres/<slug>.txt` ou texte
 collé) et veut un CV adapté et une lettre de motivation. Fournir l'offre vaut demande explicite de
-créer les fichiers décrits ci-dessous.
+créer les fichiers décrits ci-dessous. Si plusieurs offres sont fournies, les traiter une par une,
+chacune dans son propre dossier. Répondre en français, sauf demande contraire.
 
 ## Sources autorisées (seules sources de faits)
 
@@ -42,7 +43,7 @@ la lettre.
 
 ### 4. Adapter le CV → `candidatures/<slug>/CV_ZGARBUR.tex`
 
-Copier le CV maître de la langue choisie, puis adapter **uniquement** :
+Appliquer le skill `cv-generator`. Copier le CV maître de la langue choisie, puis adapter **uniquement** :
 
 - le titre sous le nom : reprendre l'intitulé de l'offre s'il correspond au parcours, sinon un titre
   proche et exact ;
@@ -86,6 +87,13 @@ Destinataire, date, motivations personnelles et disponibilité : utiliser l'offr
 Lancer `make candidature SLUG=<slug>`. Vérifier : compilation sans erreur, **une page** pour le CV et
 pour la lettre (`pdfinfo`), pas de `Overfull \hbox` notable. Si le CV dépasse une page, condenser les
 puces les moins pertinentes plutôt que réduire la police.
+
+### 8. Relecture indépendante
+
+Lancer l'agent `cv_reviewer` comme sous-agent (contexte séparé, lecture seule) en lui donnant
+l'offre, le CV maître, `ressources/profil.md`, le CV adapté et la lettre. Lui demander de signaler
+toute affirmation non étayée par les sources et les exigences de l'offre mal couvertes. Corriger
+les points fondés, puis recompiler.
 
 Contrôle final : relire chaque affirmation du CV et de la lettre et vérifier qu'elle provient d'une
 source autorisée.

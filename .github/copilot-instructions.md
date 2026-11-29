@@ -7,6 +7,6 @@
 - Dossiers générés : `candidatures/<slug>/` (CV adapté, lettre, `analyse.md`, PDF).
 - Compilation : `make candidature SLUG=<slug>` (vérifie aussi que chaque PDF fait une page), `make masters`, `make clean`.
 
-Quand une offre est fournie, appliquer le skill `application-package`. Ne jamais inventer
+Quand une offre est fournie, appliquer le skill `candidature` (`/candidature`). Ne jamais inventer
 d'expérience, de chiffre, d'outil, de niveau ou de motivation : utiliser `\aconfirmer{...}` pour
 tout élément non confirmé.
