@@ -10,3 +10,6 @@
 Quand une offre est fournie, appliquer le skill `candidature` (`/candidature`). Ne jamais inventer
 d'expérience, de chiffre, d'outil, de niveau ou de motivation : utiliser `\aconfirmer{...}` pour
 tout élément non confirmé.
+
+Commits : ne jamais ajouter de trailer `Co-authored-by` (ni aucune mention de co-auteur) dans les
+messages de commit.
