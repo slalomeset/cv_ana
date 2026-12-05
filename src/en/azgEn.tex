@@ -1,171 +1,135 @@
-\documentclass[10pt,a4paper]{article}
+%-------------------------
+% ATS-friendly CV — layout adapted from Jake's Resume
+% https://github.com/jakegut/resume (MIT License, Jake Gutierrez)
+%-------------------------
+\documentclass[a4paper,11pt]{article}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[a4paper,margin=1.15cm]{geometry}
+\usepackage[a4paper,top=1.2cm,bottom=1.2cm,left=1.5cm,right=1.5cm]{geometry}
+\usepackage{titlesec}
 \usepackage{xcolor}
 \usepackage{graphicx}
 \usepackage{enumitem}
-\usepackage{hyperref}
-\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
 
-\definecolor{sidebar}{HTML}{20354A}
-\definecolor{accent}{HTML}{287C8E}
-\definecolor{muted}{HTML}{65717C}
 % Information still to be confirmed by the candidate, highlighted in red.
 \newcommand{\aconfirmer}[1]{\textcolor{red}{\textbf{[#1]}}}
+
 \graphicspath{{ressources/photo/}{../ressources/photo/}{../../ressources/photo/}}
 
 \pagestyle{empty}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{0pt}
-\setlist[itemize]{leftmargin=1.15em,itemsep=1pt,topsep=2pt,parsep=0pt}
-\hypersetup{hidelinks}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
 
-\newcommand{\sidetitle}[1]{%
-  \vspace{0.52cm}\textcolor{white}{\large\bfseries #1}\par
-  \vspace{0.08cm}{\color{accent}\rule{\linewidth}{1.2pt}}\par
-  \vspace{0.12cm}%
+\titleformat{\section}{\vspace{-4pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% Machine-readable PDF text for ATS parsing.
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\linewidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
 }
-\newcommand{\sectiontitle}[1]{%
-  \vspace{0.20cm}{\color{accent}\Large\bfseries #1}\par
-  \vspace{0.04cm}{\color{accent}\rule{\linewidth}{1.2pt}}\par
-  \vspace{0.08cm}%
-}
-\newcommand{\job}[3]{%
-  \textcolor{muted}{\small #1}\par
-  \textbf{#2}\par
-  {\small\itshape #3}\par
-  \vspace{0.02cm}%
-}
-\newcommand{\school}[2]{%
-  \textbf{#1}\par
-  {\small #2}\par
-  \vspace{0.07cm}%
-}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.25in,itemsep=0pt,label=\textbullet]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
 
 \begin{document}
-\noindent
-{\setlength{\fboxsep}{0pt}%
-\colorbox{sidebar}{%
-  \begin{minipage}[t][0.96\textheight][t]{4.8cm}
-    \vspace{0.38cm}
-    \hspace{0.4cm}%
-    \begin{minipage}{4.0cm}
-      \centering
-      \includegraphics[width=3.1cm,trim=0 0.5167cm 0 0.5167cm,clip]{cv_photo.jpeg}
-      \par
-      \vspace{0.12cm}
-      {\color{white}\rule{3.5cm}{0.7pt}}
-      \par
-      \raggedright
 
-      \sidetitle{Contact}
-      {\color{white}\small
-        \textbf{Phone}\par
-        +33 786 55 02 83\par
-        \vspace{0.09cm}
-        \textbf{Address}\par
-        16 rue Louis Boch\par
-        74000 Annecy\par
-        \vspace{0.09cm}
-        \textbf{Email}\par
-        \href{mailto:Zgarbur.ana@gmail.com}{Zgarbur.ana@gmail.com}\par
-        \vspace{0.09cm}
-        \textbf{LinkedIn}\par
-        \href{https://www.linkedin.com/in/ana-zgarbur-44761788}{ana-zgarbur-44761788}\par
-      }
-
-      \sidetitle{Languages}
-      {\color{white}\small
-        French — bilingual\par
-        Romanian — bilingual\par
-        English — fluent\par
-        Russian — fluent\par
-        Spanish — professional proficiency\par
-      }
-
-      \sidetitle{Skills}
-      {\color{white}\small
-        SAP — EA ECC Production PRO\par
-        CONEX — DELTApass\par
-        Prodouane — DELTA G\par
-        Microsoft Office\par
-      }
-
-      \sidetitle{Personal strengths}
-      {\color{white}\small
-        Teamwork\par
-        Analytical skills\par
-        Proactivity\par
-        Adaptability\par
-        Ease in connecting with others\par
-        Interpersonal skills\par
-      }
-    \end{minipage}
-    \vspace{0.3cm}
-  \end{minipage}%
-}}%
-\hspace{0.48cm}%
-\begin{minipage}[t]{\dimexpr\textwidth-5.28cm\relax}
-  \vspace{0pt}
-  {\fontsize{23}{26}\selectfont\bfseries Anisoara ZGARBUR}\par
-  \vspace{0.10cm}
-  {\color{accent}\large\bfseries International Customer Service Coordinator}\par
-  \vspace{0.12cm}
-  {\small
-    Over 9 years of experience coordinating and optimising international flows.
-    Road, sea and air freight; import/export procedures.
-    Customer portfolio management: orders, logistics and documentation.
-  }\par
-
-  \sectiontitle{Professional experience}
-
-  \job{Since November 2017}{International Customer Service Coordinator}
-      {Entremont — Groupe Sodiaal, Annecy}
-  \begin{itemize}
-    \item Manage a customer portfolio across multiple regions: contracts, product ranges and orders.
-          \aconfirmer{figures: customers, countries, volumes, KPIs — TBC}
-    \item Oversee logistics flows: sea freight (90\,\%) and air freight (10\,\%).
-    \item Manage export documents: customs, certificates of origin, invoices, bills of lading,
-          insurance and letters of credit.
-    \item Work with external and internal contacts: freight forwarders, embassies,
-          veterinarians, quality, forecasting, sales and factories.
-    \item \aconfirmer{Supplier / service provider relations — TBC}
-    \item \aconfirmer{Export health / veterinary regulations — TBC}
-    \item Coordinate exceptional situations: stock shortages, emergency supplies and supplementary deliveries.
-    \item Lead the implementation of new export measures following Brexit.
-    \item Analyse sales and promotional activities.
-  \end{itemize}
-  \vspace{0.06cm}
-
-  \job{March – September 2017}{Export Coordinator — internship}
-      {Arval Trading — Groupe BNP Paribas, Annecy}
-  \begin{itemize}
-    \item Support customers with export, tax and customs procedures.
-    \item Participate in projects to improve export flows.
-    \item Prepare and check customs and shipping documents.
-    \item Track goods flows on the internal platform.
-  \end{itemize}
-  \vspace{0.06cm}
-
-  \job{March – July 2016}{Research Assistant — internship}
-      {CNS Institut, Courbevoie}
-  \begin{itemize}
-    \item Train, organise and supervise a team of 20 multilingual interviewers.
-    \item Analyse competitors and prices in the automotive aftermarket.
-    \item Prepare research studies and organise the contact database.
-    \item Analyse and verify results.
-    \item Write up and present results to customers.
-  \end{itemize}
-
-  \sectiontitle{Education}
-  \school{2015 – 2017 — Master’s in Management and International Business}
-         {Université d’Avignon et des Pays de Vaucluse}
-  \school{2012 – 2015 — Bachelor’s in Economic and Social Administration}
-         {Université d’Avignon et des Pays de Vaucluse}
-  \school{2009 – 2012 — Bachelor’s in International Economic Relations}
-         {Académie des Études Économiques de Moldavie}
+\begin{minipage}[c]{2.6cm}
+  \includegraphics[width=2.6cm,trim=0 0.5167cm 0 0.5167cm,clip]{cv_photo.jpeg}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{\dimexpr\linewidth-3.0cm\relax}
+  \centering
+  \textbf{\Huge \scshape Anisoara Zgarbur} \\ \vspace{3pt}
+  {\large International Customer Service Coordinator} \\ \vspace{3pt}
+  \small 16 rue Louis Boch, 74000 Annecy, France $|$ +33 786 55 02 83 \\
+  \href{mailto:Zgarbur.ana@gmail.com}{\underline{Zgarbur.ana@gmail.com}} $|$
+  \href{https://www.linkedin.com/in/ana-zgarbur-44761788}{\underline{linkedin.com/in/ana-zgarbur-44761788}}
 \end{minipage}
+\vspace{4pt}
+
+\section{Summary}
+\small{Over 9 years of experience coordinating and optimising international flows.
+Road, sea and air freight; import/export procedures.
+Customer portfolio management: orders, logistics and documentation.}
+
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {International Customer Service Coordinator}{Nov. 2017 -- Present}
+      {Entremont -- Groupe Sodiaal}{Annecy, France}
+      \resumeItemListStart
+        \resumeItem{Manage a customer portfolio across multiple regions: contracts, product ranges and orders.
+          \aconfirmer{figures: customers, countries, volumes, KPIs — TBC}}
+        \resumeItem{Oversee logistics flows: sea freight (90\,\%) and air freight (10\,\%).}
+        \resumeItem{Manage export documents: customs, certificates of origin, invoices, bills of lading,
+          insurance and letters of credit.}
+        \resumeItem{Work with external and internal contacts: freight forwarders, embassies,
+          veterinarians, quality, forecasting, sales and factories.}
+        \resumeItem{\aconfirmer{Supplier / service provider relations — TBC}}
+        \resumeItem{\aconfirmer{Export health / veterinary regulations — TBC}}
+        \resumeItem{Coordinate exceptional situations: stock shortages, emergency supplies and supplementary deliveries.}
+        \resumeItem{Lead the implementation of new export measures following Brexit.}
+        \resumeItem{Analyse sales and promotional activities.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Export Coordinator (Internship)}{Mar. 2017 -- Sep. 2017}
+      {Arval Trading -- Groupe BNP Paribas}{Annecy, France}
+      \resumeItemListStart
+        \resumeItem{Support customers with export, tax and customs procedures.}
+        \resumeItem{Participate in projects to improve export flows.}
+        \resumeItem{Prepare and check customs and shipping documents.}
+        \resumeItem{Track goods flows on the internal platform.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Research Assistant (Internship)}{Mar. 2016 -- Jul. 2016}
+      {CNS Institut}{Courbevoie, France}
+      \resumeItemListStart
+        \resumeItem{Train, organise and supervise a team of 20 multilingual interviewers.}
+        \resumeItem{Analyse competitors and prices in the automotive aftermarket.}
+        \resumeItem{Prepare research studies and organise the contact database.}
+        \resumeItem{Analyse and verify results.}
+        \resumeItem{Write up and present results to customers.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Université d'Avignon et des Pays de Vaucluse}{Avignon, France}
+      {Master's in Management and International Business}{2015 -- 2017}
+    \resumeSubheading
+      {Université d'Avignon et des Pays de Vaucluse}{Avignon, France}
+      {Bachelor's in Economic and Social Administration}{2012 -- 2015}
+    \resumeSubheading
+      {Académie des Études Économiques de Moldavie}{Moldova}
+      {Bachelor's in International Economic Relations}{2009 -- 2012}
+  \resumeSubHeadingListEnd
+
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{ERP \& Tools}{: SAP (EA ECC Production PRO), Microsoft Office} \\
+     \textbf{Customs Software}{: CONEX, DELTApass, Prodouane, DELTA G} \\
+     \textbf{Languages}{: French (bilingual), Romanian (bilingual), English (fluent), Russian (fluent), Spanish (professional proficiency)} \\
+     \textbf{Personal Strengths}{: Teamwork, analytical skills, proactivity, adaptability, ease in connecting with others, interpersonal skills}
+    }}
+ \end{itemize}
+
 \end{document}
